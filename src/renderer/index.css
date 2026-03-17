@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body, #root { height: 100%; }
+code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace; }
+a { color: #80A0FF; }
+.scroll { overflow: auto; }
+.input {
+  @apply bg-neutral-800 border border-neutral-700 rounded px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand-500;
+}
+.btn {
+  @apply bg-brand-600 hover:bg-brand-500 active:bg-brand-700 text-white text-sm px-3 py-2 rounded;
+}
+.card {
+  @apply bg-neutral-800 border border-neutral-700 rounded p-3;
+}

@@ -1,0 +1,21 @@
+appId: com.atlan.claude.code.ide
+productName: Atlan Claude Code IDE
+files:
+  - "dist/**"
+  - "dist-electron/**"
+  - "node_modules/**"
+  - "package.json"
+directories:
+  output: "release"
+mac:
+  target:
+    - dmg
+  category: public.app-category.developer-tools
+win:
+  target:
+    - nsis
+linux:
+  target:
+    - AppImage
+  category: Development
+publish: null
